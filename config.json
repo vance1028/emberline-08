@@ -1,0 +1,7 @@
+{
+  "addr": ":54598",
+  "checkin_interval": "2h",
+  "fire_response_deadline": "15m",
+  "offline_sync_interval": "30s",
+  "fire_monitor_interval": "5s"
+}
