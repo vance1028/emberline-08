@@ -79,7 +79,7 @@ func (e *EventReport) IsOverdue(now time.Time) bool {
 	if e.State == EventStateResponded || e.State == EventStateClosed {
 		return false
 	}
-	return now.After(e.Deadline)
+	return !now.Before(e.Deadline)
 }
 
 // Standard domain errors for event-related operations.
